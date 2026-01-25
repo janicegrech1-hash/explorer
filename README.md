@@ -1,7 +1,7 @@
 <p align="center">
     <img alt="Solana" src="https://i.imgur.com/IKyzQ6T.png" width="250" />
 </p>
-
+new to solana 
 # Solana Explorer
 
 The Solana Explorer is a web application that allows users to explore the Solana blockchain. It provides a user-friendly interface to view transactions, accounts, blocks, and other on-chain data. The Explorer supports various protocol integrations, allowing users to inspect and understand different types of transactions and instructions on the Solana network.
